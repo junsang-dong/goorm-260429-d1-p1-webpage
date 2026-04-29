@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="AgentDJ Studio — AI 에이전트로 현대적인 애플리케이션을 기획부터 배포까지. 에이전시 소개 페이지."
+    />
+    <title>AgentDJ Studio — AI 에이전트 기반 애플리케이션 빌드</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,450&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skip.link">본문으로 건너뛰기</a>
+
+    <header class="site-header" id="top">
+      <div class="header-inner container">
+        <a
+          class="brand"
+          href="#hero"
+          data-i18n-aria="brand.ariaHome"
+          aria-label="AgentDJ Studio 홈"
+        >
+          <img
+            src="assets/logo.svg"
+            width="36"
+            height="36"
+            alt=""
+            class="brand-mark"
+          />
+          <span class="brand-name">AgentDJ Studio</span>
+        </a>
+
+        <nav
+          class="site-nav"
+          id="site-nav"
+          aria-label="주요 섹션"
+          data-i18n-aria="nav.sections"
+        >
+          <ul class="nav-list">
+            <li>
+              <a href="#services" data-i18n="nav.services">서비스</a>
+            </li>
+            <li>
+              <a href="#deep-context" data-i18n="nav.context">컨텍스트</a>
+            </li>
+            <li><a href="#agents" data-i18n="nav.agents">에이전트</a></li>
+            <li>
+              <a href="#lifecycle" data-i18n="nav.lifecycle">라이프사이클</a>
+            </li>
+            <li>
+              <a href="#ecosystem" data-i18n="nav.integrations">연동</a>
+            </li>
+            <li><a href="#trust" data-i18n="nav.trust">신뢰</a></li>
+            <li>
+              <a class="nav-cta" href="#cta" data-i18n="nav.contact">문의</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-tools">
+          <div
+            class="lang-switch"
+            role="group"
+            data-i18n-aria="controls.lang"
+            aria-label="언어"
+          >
+            <button
+              type="button"
+              class="lang-btn is-active"
+              data-lang="ko"
+              aria-pressed="true"
+            >
+              KO
+            </button>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="en"
+              aria-pressed="false"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="lang-btn"
+              data-lang="ja"
+              aria-pressed="false"
+            >
+              JA
+            </button>
+          </div>
+          <button
+            type="button"
+            class="theme-toggle"
+            aria-pressed="false"
+            aria-label="테마 전환"
+          >
+            <span class="theme-icon theme-icon-dark" aria-hidden="true"></span>
+            <span class="theme-icon theme-icon-light" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="sr-only" data-i18n="nav.toggleOpen">메뉴 열기</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section id="hero" class="hero section" aria-labelledby="hero-heading">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">
+              AgentDJ Studio · AI-native agency
+            </p>
+            <h1
+              id="hero-heading"
+              class="hero-title"
+              data-i18n="hero.titleHtml"
+              data-i18n-html
+            >
+              아이디어를 <span class="accent">에이전트와 함께</span> 제품으로
+            </h1>
+            <p class="hero-lede" data-i18n="hero.ledeHtml" data-i18n-html>
+              구현에만 매몰되지 마세요.
+              <strong>AI 에이전트를 활용한 현대적인 애플리케이션 빌드</strong>를
+              핵심 가치로, 기획·설계·배포까지 한 파이프라인으로 이끕니다.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#cta" data-i18n="hero.ctaPrimary"
+                >프로젝트 문의</a
+              >
+              <a class="btn btn-ghost" href="#services" data-i18n="hero.ctaGhost"
+                >서비스 살펴보기</a
+              >
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="hero-card-stack">
+              <div class="mock-card mock-card-top">
+                <span class="mock-label" data-i18n="hero.mockPlanningLabel"
+                  >Planning agent</span
+                >
+                <span data-i18n="hero.mockPlanningText"
+                  >요구사항 정리 및 스코프 초안 완료</span
+                >
+              </div>
+              <div class="mock-card">
+                <span class="mock-label" data-i18n="hero.mockBuildLabel"
+                  >Build agent</span
+                >
+                <span data-i18n="hero.mockBuildText"
+                  >컴포넌트·API·테스트 초안 생성</span
+                >
+              </div>
+              <div class="mock-card mock-card-accent">
+                <span class="mock-label" data-i18n="hero.mockShipLabel">Ship</span>
+                <span data-i18n="hero.mockShipText">CI · 스테이징 검증 후 프로덕션</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="services"
+        class="section section-alt"
+        aria-labelledby="services-heading"
+      >
+        <div class="container">
+          <div class="section-head">
+            <h2 id="services-heading" class="section-title">
+              <span data-i18n="services.title">어디서든 맞물리는 협업</span>
+              <span class="title-en">Everywhere we work</span>
+            </h2>
+            <p class="section-intro" data-i18n="services.intro"></p>
+          </div>
+          <ul class="card-grid card-grid-3">
+            <li>
+              <article class="surface-card reveal">
+                <h3 class="surface-card-title" data-i18n="services.card1.title"></h3>
+                <p class="muted" data-i18n="services.card1.body"></p>
+              </article>
+            </li>
+            <li>
+              <article class="surface-card reveal">
+                <h3 class="surface-card-title" data-i18n="services.card2.title"></h3>
+                <p class="muted" data-i18n="services.card2.body"></p>
+              </article>
+            </li>
+            <li>
+              <article class="surface-card reveal">
+                <h3 class="surface-card-title" data-i18n="services.card3.title"></h3>
+                <p class="muted" data-i18n="services.card3.body"></p>
+              </article>
+            </li>
+            <li>
+              <article class="surface-card reveal">
+                <h3 class="surface-card-title" data-i18n="services.card4.title"></h3>
+                <p class="muted" data-i18n="services.card4.body"></p>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        id="collaboration"
+        class="section"
+        aria-labelledby="collaboration-heading"
+      >
+        <div class="container split reverse">
+          <div class="split-copy reveal">
+            <h2 id="collaboration-heading" class="section-title">
+              <span data-i18n="collab.title">비동·클라우드 협업</span>
+              <span class="title-en">Always-on context</span>
+            </h2>
+            <p data-i18n="collab.body"></p>
+          </div>
+          <div class="split-panel reveal">
+            <div class="pill-list">
+              <span class="pill" data-i18n="collab.pill1"></span>
+              <span class="pill" data-i18n="collab.pill2"></span>
+              <span class="pill" data-i18n="collab.pill3"></span>
+              <span class="pill" data-i18n="collab.pill4"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="deep-context"
+        class="section section-alt"
+        aria-labelledby="deep-heading"
+      >
+        <div class="container split">
+          <div class="split-copy reveal">
+            <h2 id="deep-heading" class="section-title">
+              <span data-i18n="deep.title">비즈니스 맥락부터 읽습니다</span>
+              <span class="title-en">Deep understanding</span>
+            </h2>
+            <p data-i18n="deep.bodyHtml" data-i18n-html>
+              레거시 코드와 도메인 용어만이 아니라, 제품 문서와 디자인 토큰,
+              과거 결정의 이유까지 합쳐 <strong>에이전트가 참조할 지식 레이어</strong>를
+              만듭니다.
+            </p>
+          </div>
+          <div class="split-panel reveal">
+            <blockquote class="quote-panel" data-i18n="deep.quote"></blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="agents" class="section" aria-labelledby="agents-heading">
+        <div class="container">
+          <div class="section-head">
+            <h2 id="agents-heading" class="section-title">
+              <span data-i18n="agents.title">병렬 역할 에이전트</span>
+              <span class="title-en">Agents in concert</span>
+            </h2>
+            <p class="section-intro" data-i18n="agents.intro"></p>
+          </div>
+          <ol class="agent-steps">
+            <li class="reveal">
+              <span class="agent-step-num">1</span>
+              <div>
+                <h3 class="surface-card-title" data-i18n="agents.d1.title"></h3>
+                <p class="muted" data-i18n="agents.d1.body"></p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="agent-step-num">2</span>
+              <div>
+                <h3 class="surface-card-title" data-i18n="agents.d2.title"></h3>
+                <p class="muted" data-i18n="agents.d2.body"></p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="agent-step-num">3</span>
+              <div>
+                <h3 class="surface-card-title" data-i18n="agents.d3.title"></h3>
+                <p class="muted" data-i18n="agents.d3.body"></p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        id="team-rules"
+        class="section section-alt"
+        aria-labelledby="rules-heading"
+      >
+        <div class="container split reverse">
+          <div class="split-copy reveal">
+            <h2 id="rules-heading" class="section-title">
+              <span data-i18n="rules.title">팀의 규칙을 에이전트에게</span>
+              <span class="title-en">Your rules. Our agents.</span>
+            </h2>
+            <p data-i18n="rules.bodyHtml" data-i18n-html></p>
+          </div>
+          <ul class="checklist reveal">
+            <li data-i18n="rules.li1"></li>
+            <li data-i18n="rules.li2"></li>
+            <li data-i18n="rules.li3"></li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        id="lifecycle"
+        class="section"
+        aria-labelledby="lifecycle-heading"
+      >
+        <div class="container">
+          <div class="section-head">
+            <h2 id="lifecycle-heading" class="section-title">
+              <span data-i18n="life.title">기획부터 수정까지 한 사이클</span>
+              <span class="title-en">Plan · Design · Debug</span>
+            </h2>
+            <p class="section-intro" data-i18n="life.intro"></p>
+          </div>
+          <div class="lifecycle-grid">
+            <article class="lifecycle-card reveal">
+              <h3 class="lifecycle-label">Plan</h3>
+              <p class="muted" data-i18n="life.plan.body"></p>
+            </article>
+            <article class="lifecycle-card reveal">
+              <h3 class="lifecycle-label">Design</h3>
+              <p class="muted" data-i18n="life.design.body"></p>
+            </article>
+            <article class="lifecycle-card reveal">
+              <h3 class="lifecycle-label">Debug</h3>
+              <p class="muted" data-i18n="life.debug.body"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="capabilities"
+        class="section section-alt"
+        aria-labelledby="capabilities-heading"
+      >
+        <div class="container">
+          <div class="section-head">
+            <h2 id="capabilities-heading" class="section-title">
+              <span data-i18n="cap.title">빌드·컨텍스트·히스토리</span>
+              <span class="title-en">Ship confidently</span>
+            </h2>
+            <p class="section-intro" data-i18n="cap.intro"></p>
+          </div>
+          <div class="capability-cards">
+            <article class="capability-card reveal">
+              <h3 data-i18n="cap.c1.title"></h3>
+              <p class="muted" data-i18n="cap.c1.body"></p>
+            </article>
+            <article class="capability-card reveal">
+              <h3 data-i18n="cap.c2.title"></h3>
+              <p class="muted" data-i18n="cap.c2.body"></p>
+            </article>
+            <article class="capability-card reveal">
+              <h3 data-i18n="cap.c3.title"></h3>
+              <p class="muted" data-i18n="cap.c3.body"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="ecosystem"
+        class="section"
+        aria-labelledby="ecosystem-heading"
+      >
+        <div class="container split">
+          <div class="split-copy reveal">
+            <h2 id="ecosystem-heading" class="section-title">
+              <span data-i18n="eco.title">도구·스킬·연동 레이어</span>
+              <span class="title-en">Extend with ecosystem</span>
+            </h2>
+            <p data-i18n="eco.intro"></p>
+          </div>
+          <ul class="ecosystem-list reveal">
+            <li data-i18n="eco.li1" data-i18n-html></li>
+            <li data-i18n="eco.li2" data-i18n-html></li>
+            <li data-i18n="eco.li3" data-i18n-html></li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        id="trust"
+        class="section section-alt"
+        aria-labelledby="trust-heading"
+      >
+        <div class="container">
+          <div class="section-head">
+            <h2 id="trust-heading" class="section-title">
+              <span data-i18n="trust.title">함께한 파트너 목소리</span>
+              <span class="title-en">Trusted teams</span>
+            </h2>
+            <p
+              class="section-intro trust-note"
+              data-i18n="trust.noteHtml"
+              data-i18n-html
+            >
+              아래 인용은 <strong>UI 데모용 예시 카피</strong>입니다.
+            </p>
+          </div>
+          <div class="testimonials">
+            <blockquote class="testimonial reveal">
+              <p data-i18n="trust.t1.quote"></p>
+              <footer data-i18n="trust.t1.meta"></footer>
+            </blockquote>
+            <blockquote class="testimonial reveal">
+              <p data-i18n="trust.t2.quote"></p>
+              <footer data-i18n="trust.t2.meta"></footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="highlights"
+        class="section"
+        aria-labelledby="highlights-heading"
+      >
+        <div class="container">
+          <div class="section-head">
+            <h2 id="highlights-heading" class="section-title">
+              <span data-i18n="hi.title">최근 하이라이트</span>
+              <span class="title-en">Latest work</span>
+            </h2>
+            <p class="section-intro" data-i18n="hi.intro"></p>
+          </div>
+          <div class="highlight-cards">
+            <article class="highlight-card reveal">
+              <h3 data-i18n="hi.h1.title"></h3>
+              <p class="muted" data-i18n="hi.h1.body"></p>
+              <span class="muted small" data-i18n="hi.h1.meta"></span>
+            </article>
+            <article class="highlight-card reveal">
+              <h3 data-i18n="hi.h2.title"></h3>
+              <p class="muted" data-i18n="hi.h2.body"></p>
+              <span class="muted small" data-i18n="hi.h2.meta"></span>
+            </article>
+            <article class="highlight-card reveal">
+              <h3 data-i18n="hi.h3.title"></h3>
+              <p class="muted" data-i18n="hi.h3.body"></p>
+              <span class="muted small" data-i18n="hi.h3.meta"></span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="cta"
+        class="section cta-section section-alt"
+        aria-labelledby="cta-heading"
+      >
+        <div class="container cta-wide">
+          <div class="cta-row">
+            <div class="cta-copy">
+              <h2 id="cta-heading" class="section-title cta-title">
+                <span data-i18n="cta.title"></span>
+              </h2>
+              <p class="muted" data-i18n="cta.lede"></p>
+              <div class="cta-actions cta-actions-inline">
+                <a class="btn btn-ghost btn-lg" href="#hero" data-i18n="cta.backTop"
+                  >처음부터 다시 보기</a
+                >
+              </div>
+            </div>
+            <div class="cta-form-wrap">
+              <h3 class="form-heading" id="cta-form-heading" data-i18n="cta.formTitle">
+                문의 남기기
+              </h3>
+              <form
+                class="contact-form"
+                id="contact-form"
+                action="https://formsubmit.co/naebon@naver.com"
+                method="POST"
+              >
+                <input type="hidden" name="_subject" value="" />
+                <input type="hidden" name="_next" id="form-next" value="" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input
+                  type="text"
+                  name="_gotcha"
+                  class="form-honeypot"
+                  tabindex="-1"
+                  autocomplete="off"
+                  aria-hidden="true"
+                />
+                <div class="form-field">
+                  <label for="cf-name" data-i18n="cta.formName">이름</label>
+                  <input
+                    id="cf-name"
+                    name="name"
+                    type="text"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="cf-email" data-i18n="cta.formEmail"
+                    >회신 이메일</label
+                  >
+                  <input
+                    id="cf-email"
+                    name="email"
+                    type="email"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+                <div class="form-field">
+                  <label for="cf-msg" data-i18n="cta.formMessage">문의 내용</label>
+                  <textarea
+                    id="cf-msg"
+                    name="message"
+                    rows="4"
+                    required
+                  ></textarea>
+                </div>
+                <button class="btn btn-primary btn-full" type="submit" data-i18n="cta.formSubmit">
+                  전송하기
+                </button>
+                <p class="form-hint muted small" data-i18n="cta.formPrivacy"></p>
+                <p class="form-hint-muted muted small" data-i18n="cta.formHintActivate"></p>
+                <div
+                  class="thanks-banner"
+                  id="cta-thanks"
+                  role="status"
+                  hidden
+                  tabindex="-1"
+                >
+                  <p data-i18n="cta.formThanksUrlParam"></p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">AgentDJ Studio</span>
+          <p class="muted small" data-i18n="footer.tagline"></p>
+        </div>
+        <nav
+          class="footer-nav"
+          aria-label="푸터 링크"
+          data-i18n-aria="footer.nav"
+        >
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#lifecycle" data-i18n="nav.lifecycle">Lifecycle</a>
+          <a href="mailto:naebon@naver.com">naebon@naver.com</a>
+        </nav>
+        <p class="footer-meta small muted" data-i18n="footer.meta"></p>
+      </div>
+    </footer>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
